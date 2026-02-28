@@ -4,6 +4,28 @@
 # Длина пароля по умолчанию
 DEFAULT_LENGTH = 8
 
+# Уровни сложности
+COMPLEXITY_LEVELS = {
+    'easy': {
+        'length': 6,
+        'use_uppercase': False,
+        'use_digits': False,
+        'use_symbols': False
+    },
+    'medium': {
+        'length': 8,
+        'use_uppercase': True,
+        'use_digits': True,
+        'use_symbols': False
+    },
+    'strong': {
+        'length': 12,
+        'use_uppercase': True,
+        'use_digits': True,
+        'use_symbols': True
+    }
+}
+
 # Наборы символов
 LOWERCASE = 'abcdefghijklmnopqrstuvwxyz'
 UPPERCASE = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'
