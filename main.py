@@ -43,6 +43,25 @@ def main():
     
     # Сохранение
     save = input(f"\n{Fore.CYAN}Сохранить в файл? (y/n):{Style.RESET_ALL} ").lower()
+
+def main():
+    print(" Генератор паролей")
+    print("-" * 30)
+    
+    # Просим длину
+    try:
+        length = int(input("Введите длину пароля (по умолчанию 8): ") or "8")
+    except ValueError:
+        length = 8
+        print("Использую значение по умолчанию: 8")
+    
+    # Генерируем
+    password = generator.generate_password(length)
+    print(f"\nСгенерированный пароль: {password}")
+    
+    # Спрашиваем, сохранить ли
+    save = input("\nСохранить в файл? (y/n): ").lower()
+
     if save == 'y':
         utils.save_password_to_file(password)
 
